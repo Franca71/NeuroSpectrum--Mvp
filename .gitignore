@@ -1,0 +1,22 @@
+# Dependências (cada um reinstala com npm install)
+node_modules/
+*/node_modules/
+
+# Variáveis de ambiente (contêm senhas/credenciais — nunca vão pro Git)
+.env
+.env.local
+.env.production
+*/.env
+*/.env.local
+*/.env.production
+
+# Builds
+frontend/dist/
+frontend/.tanstack/
+frontend/.wrangler/
+frontend/src/routeTree.gen.ts
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db

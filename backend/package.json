@@ -1,0 +1,21 @@
+{
+  "name": "clinica-backend",
+  "version": "1.0.0",
+  "description": "Backend CRUD para sistema de clínica (administradores, profissionais, pacientes, disponibilidade, prof_disponibilidade, consultas)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
